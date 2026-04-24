@@ -1,0 +1,22 @@
+nikhil@DESKTOP-0KS1I7H:~$ cd ~
+nikhil@DESKTOP-0KS1I7H:~$ touch index.html
+nikhil@DESKTOP-0KS1I7H:~$ echo "<html><body><h1>Hello World - Web Server</h1></body></html>" > index.html
+nikhil@DESKTOP-0KS1I7H:~$ cat index.html
+<html><body><h1>Hello World - Web Server</h1></body></html>
+nikhil@DESKTOP-0KS1I7H:~$ ls -l index.html
+-rw-r--r-- 1 nikhil nikhil 60 Apr 24 05:52 index.html
+nikhil@DESKTOP-0KS1I7H:~$ chmod 777 index.html
+nikhil@DESKTOP-0KS1I7H:~$ ls -l index.html
+-rwxrwxrwx 1 nikhil nikhil 60 Apr 24 05:52 index.html
+nikhil@DESKTOP-0KS1I7H:~$ sudo chown www-data:www-data index.html
+[sudo] password for nikhil:
+nikhil@DESKTOP-0KS1I7H:~$ chmod 755 index.html
+chmod: changing permissions of 'index.html': Operation not permitted
+nikhil@DESKTOP-0KS1I7H:~$ ls -l index.html
+-rwxrwxrwx 1 www-data www-data 60 Apr 24 05:52 index.html
+nikhil@DESKTOP-0KS1I7H:~$ chmod 755 index.html
+chmod: changing permissions of 'index.html': Operation not permitted
+nikhil@DESKTOP-0KS1I7H:~$ sudo chmod 755 index.html
+nikhil@DESKTOP-0KS1I7H:~$ ls -l index.html
+-rwxr-xr-x 1 www-data www-data 60 Apr 24 05:52 index.html
+nikhil@DESKTOP-0KS1I7H:~$
